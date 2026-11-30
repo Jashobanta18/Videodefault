@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "VideoDefault",
+    "slug": "videodefault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.videodefault.downloader",
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow VideoDefault to save downloaded videos to your gallery.",
+          "savePhotosPermission": "Allow VideoDefault to save downloaded videos to your gallery.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ]
+  }
+}
